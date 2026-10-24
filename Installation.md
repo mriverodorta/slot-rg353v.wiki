@@ -38,11 +38,11 @@ On a macOS file-open dialog, **Command + Shift + G** opens Go to Folder if you n
 
 ### 2. Choose where to install
 
-![Choose this SD card](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/v0.1.0/wiki/images/setup/01-destination-sd.png)
+![Choose this SD card](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/f998f84/wiki/images/setup/01-destination-sd.png)
 
 **Set up this SD card** keeps Slot on the card you just flashed and allocates its remaining space for games. This is the simplest way to try the firmware without replacing an existing internal installation.
 
-![Choose internal eMMC](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/v0.1.0/wiki/images/setup/02-destination-emmc.png)
+![Choose internal eMMC](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/f998f84/wiki/images/setup/02-destination-emmc.png)
 
 **Install to internal storage** copies the complete selected system to eMMC and replaces its existing contents, including Android. The SD is the installer source. The capacities shown here are examples; trust the values on your own device.
 
@@ -50,7 +50,7 @@ Use **Up/Down** to choose and **A** to continue. B powers off from this first pa
 
 ### 3. Pick a preset
 
-![Preset descriptions](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/v0.1.0/wiki/images/setup/04-preset-recommended.png)
+![Preset descriptions](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/f998f84/wiki/images/setup/04-preset-recommended.png)
 
 | Preset | What happens next |
 | --- | --- |
@@ -61,29 +61,29 @@ Use **Up/Down** to choose and **A** to continue. B powers off from this first pa
 
 Use the **D-pad in all four directions** to move through the 2×2 grid: Minimal / Recommended on top, Full / Custom below. Press **A** to select or **B** to return. Full automatically follows the image's module catalog; future features are included without maintaining a separate preset list. It installs optional capabilities; settings such as Enhanced Audio remain Off until enabled.
 
-![Full preset selected](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/v0.1.0/wiki/images/setup/05-preset-full.png)
+![Full preset selected](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/f998f84/wiki/images/setup/05-preset-full.png)
 
 Minimal and Recommended do not install networking or developer tools. A Minimal SD installation can receive games through a computer card reader. Before choosing Minimal for internal storage, consider how you will add games; choose Recommended, Full or Custom to include a transfer method.
 
 ### 4. Select features, if using Custom
 
-![Choose features](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/v0.1.0/wiki/images/setup/06-features-emulators.png)
+![Choose features](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/f998f84/wiki/images/setup/06-features-emulators.png)
 
 Use **A or Left/Right** to turn a feature On/Off. Hold Up/Down to move through the longer list. **Y** explains the selected feature; **B** closes the explanation.
 
-![Feature explanation](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/v0.1.0/wiki/images/setup/info-usb-network.png)
+![Feature explanation](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/f998f84/wiki/images/setup/info-usb-network.png)
 
 At least one emulator is required. mGBA plays GB/GBC/GBA; gpSP plays GBA. The selector adds required dependencies where appropriate and explains unavailable combinations. [Every module and its explanation](https://github.com/mriverodorta/slot-rg353v/wiki/Setup-and-Modules).
 
 Choose **Review Installation** at the bottom. B returns to presets.
 
-![No transfer route warning](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/v0.1.0/wiki/images/setup/15-no-transfer-warning.png)
+![No transfer route warning](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/f998f84/wiki/images/setup/15-no-transfer-warning.png)
 
 Read access warnings carefully. An eMMC installation without USB Storage, an external-card route or a network service has no convenient way to receive games afterward. Go back and select a route if that was unintended.
 
 ### 5. Review your selection
 
-![Review selected installation](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/v0.1.0/wiki/images/setup/08-review-top.png)
+![Review selected installation](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/f998f84/wiki/images/setup/08-review-top.png)
 
 Scroll through the entire review to see the destination, consoles, preset, installed features, game-transfer routes and startup behavior. This page does not change toggles. **B** goes back to edit; **A** advances to confirmation.
 
@@ -91,31 +91,31 @@ Scroll through the entire review to see the destination, consoles, preset, insta
 
 | SD setup | Internal installation |
 | --- | --- |
-| ![SD confirmation](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/v0.1.0/wiki/images/setup/10-confirm-sd.png) | ![eMMC erase confirmation](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/v0.1.0/wiki/images/setup/13-confirm-emmc.png) |
+| ![SD confirmation](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/f998f84/wiki/images/setup/10-confirm-sd.png) | ![eMMC erase confirmation](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/f998f84/wiki/images/setup/13-confirm-emmc.png) |
 
 The final page shows the partition allocation. The initial choice is **Cancel**. Select **Set Up SD Card** or **Erase and Install** only after checking the destination. Internal installation erases internal data. Use adequate charge or a reliable power source; do not interrupt partitioning or copying.
 
 ### 7. Wait for setup
 
-![Installation activity](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/v0.1.0/wiki/images/setup/progress-088-1.png)
+![Installation activity](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/f998f84/wiki/images/setup/progress-088-1.png)
 
 The operation name, progress bar, moving activity indicator and elapsed counter show what is happening. A stage can take longer on a slower card. The illustration is a demonstration, not an installation-speed claim. Do not power off during setup.
 
 ### 8. Restart into Slot
 
-![Completed SD installation](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/v0.1.0/wiki/images/setup/12-complete-sd.png)
+![Completed SD installation](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/f998f84/wiki/images/setup/12-complete-sd.png)
 
 Read the completed page for game-folder and transfer instructions; it scrolls. **A** restarts and **B** powers off. With our eMMC selector present, hold **F while pressing A** and retain F until the splash to boot this SD. An eMMC installation starts normally without F.
 
 ### 9. Set the clock
 
-![Initial clock configuration](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/v0.1.0/wiki/images/features/clock-setup.png)
+![Initial clock configuration](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/f998f84/wiki/images/features/clock-setup.png)
 
 Clock setup remains part of first run. Miami/Eastern is preselected. Check the date, time and UTC offset, then press A to confirm. The default is UTC−04:00; use UTC−05:00 during standard time. Do not assume automatic daylight-saving adjustment. Optional automatic network time requires an enabled internet connection. [First-run configuration](https://github.com/mriverodorta/slot-rg353v/wiki/First-Run-and-Settings).
 
 ### Setup animation and video
 
-![Native setup walkthrough](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/v0.1.0/wiki/media/setup-walkthrough.gif)
+![Native setup walkthrough](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/f998f84/wiki/media/setup-walkthrough.gif)
 
 This rendered walkthrough demonstrates the interface and condenses installation progress. SD capacity, selected modules and installation speed vary.
 

@@ -15,9 +15,9 @@ Presets appear in a 2×2 grid: Minimal and Recommended above Full and Custom. Us
 
 On the feature selector, **A or Left/Right** switches the selected feature On/Off. **Y** opens its explanation and **B** closes that explanation. Continue moves to review. Review is read-only; B returns to change choices. An activity indicator and elapsed time show that installation is working.
 
-![Preset choice](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/v0.1.0/wiki/images/setup/05-preset-custom.png)
+![Preset choice](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/f998f84/wiki/images/setup/05-preset-custom.png)
 
-![Custom module selection](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/v0.1.0/wiki/images/setup/06-features-emulators.png)
+![Custom module selection](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/f998f84/wiki/images/setup/06-features-emulators.png)
 
 See the [complete illustrated installation](https://github.com/mriverodorta/slot-rg353v/wiki/Installation) for the SD/eMMC path. The [visual reference](https://github.com/mriverodorta/slot-rg353v/wiki/Screens-and-Media#feature-explanations) contains the Y explanation for every module, captured from the current catalog.
 

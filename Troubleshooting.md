@@ -2,7 +2,7 @@
 
 ## Diagnostics and profilers
 
-![Diagnostics menu](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/v0.1.0/wiki/images/features/diagnostics.png)
+![Diagnostics menu](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/f998f84/wiki/images/features/diagnostics.png)
 
 System → Diagnostics shows live readings, versions and service status when its module is installed. Collection happens while the page is open. An inactive optional service may simply be switched off; a completed oneshot unit can be active without a running process. Diagnostics does not export reports or create report files.
 

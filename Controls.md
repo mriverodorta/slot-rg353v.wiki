@@ -4,7 +4,7 @@ Installed modules and System → Features can hide or disable actions. Controls 
 
 ## Shelf and menus
 
-![Shelf controls configuration](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/v0.1.0/wiki/images/features/controls-shelf.png)
+![Shelf controls configuration](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/f998f84/wiki/images/features/controls-shelf.png)
 
 Use Left/Right to browse cartridges, **L1/R1** to switch shelves and **Y** to toggle a favorite with the default layout. The current cartridge's name appears briefly, then fades. A opens the selected game. In menus, Up/Down selects, A opens/confirms, B goes back, and Left/Right changes a selected value. Holding a direction repeats through longer menus. Follow the displayed button legends for context-specific actions such as core selection.
 
@@ -34,12 +34,12 @@ System → Features separates the state browser from manual shortcuts, and allow
 
 Use Controls to change supported game bindings and shortcuts. Resolve conflicts shown by the menu. If a shortcut appears inactive, first check its installed module and corresponding System → Features toggle.
 
-![Shortcut configuration](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/v0.1.0/wiki/images/features/controls-shortcuts.png)
+![Shortcut configuration](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/f998f84/wiki/images/features/controls-shortcuts.png)
 
-![Console button configuration](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/v0.1.0/wiki/images/features/controls-game.png)
+![Console button configuration](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/f998f84/wiki/images/features/controls-game.png)
 
 Open **Controls → Console Buttons**, **Shortcuts** or **Shelf Buttons**. Select the action and press A to record a replacement, then follow the on-screen button hints. Use the recording page's cancel/reset actions if you change your mind. The Help menu reflects available features and the installed controls.
 
-![Recording a new binding](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/v0.1.0/wiki/images/features/controls-recording.png)
+![Recording a new binding](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/f998f84/wiki/images/features/controls-recording.png)
 
-![Help menu](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/v0.1.0/wiki/images/features/help.png)
+![Help menu](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/f998f84/wiki/images/features/help.png)
