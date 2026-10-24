@@ -2,7 +2,7 @@
 
 The tested internal display is 640×480. GB/GBC games are 160×144; GBA games are 240×160. These shapes do not exactly match the panel.
 
-![Screen configuration](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/81c0148/wiki/images/features/screen.png)
+![Screen configuration](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/3e67f82/wiki/images/features/screen.png)
 
 | Console / mode | Game rectangle | Unused space |
 | --- | --- | --- |
@@ -17,7 +17,7 @@ Slot borders use the full-height GB/GBC and full-width GBA layouts. GBA is align
 
 | GBA | GB | GBC |
 | --- | --- | --- |
-| ![GBA picture settings](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/81c0148/wiki/images/features/screen-gba.png) | ![GB picture settings](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/81c0148/wiki/images/features/screen-gb.png) | ![GBC picture settings](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/81c0148/wiki/images/features/screen-gbc.png) |
+| ![GBA picture settings](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/3e67f82/wiki/images/features/screen-gba.png) | ![GB picture settings](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/3e67f82/wiki/images/features/screen-gb.png) | ![GBC picture settings](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/3e67f82/wiki/images/features/screen-gbc.png) |
 
 - **Off:** no selected decorative shader; baseline display sampling/scaling still occurs.
 - **Shimmerless:** controls fractional-scaling shimmer while keeping a clean picture.
@@ -31,7 +31,7 @@ Open Screen → Game Boy, Game Boy Color or Game Boy Advance. Left/Right cycles 
 
 ### Border style and positioning
 
-![Overlay switches](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/81c0148/wiki/images/features/overlays.png)
+![Overlay switches](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/3e67f82/wiki/images/features/overlays.png)
 
 Open **Screen → Overlays**. **Overlay** enables/disables the border; **Overlay Style** selects Slot or Perfect. The GBA Slot opening fills the width, aligns to the top and leaves a logo strip below. GB/GBC fill the height with their console borders on the sides. No game pixels are intentionally cropped by those Slot layouts.
 
@@ -47,8 +47,8 @@ Use [Retro Game Corps' guide](https://retrogamecorps.com/2024/09/01/guide-shader
 
 The illustrations below use **Perfect overlay + Shimmerless**. They show games running through the qualified mGBA core in the documentation capture environment; they are picture examples, not device performance measurements.
 
-![Zelda with Perfect and Shimmerless](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/81c0148/wiki/images/features/game-zelda.png)
+![Zelda with Perfect and Shimmerless](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/3e67f82/wiki/images/features/game-zelda.png)
 
-![Metroid Fusion with Perfect and Shimmerless](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/81c0148/wiki/images/features/game-metroid-fusion.png)
+![Metroid Fusion with Perfect and Shimmerless](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/3e67f82/wiki/images/features/game-metroid-fusion.png)
 
-![Golden Sun battle with Perfect and Shimmerless](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/81c0148/wiki/images/features/game-golden-sun-battle.png)
+![Golden Sun battle with Perfect and Shimmerless](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/3e67f82/wiki/images/features/game-golden-sun-battle.png)

@@ -2,19 +2,21 @@
 
 ## Before starting: stock Android and the legacy bootloader
 
-**An RG353V with stock Android needs additional preparation.** [ROCKNIX's RG353 device guide](https://rocknix.org/devices/anbernic/rg353pmvvs/#installation) says its legacy eMMC bootloader is unsupported and requires erasing Android before SD boot. This applies even if you intend to keep Slot on SD.
+**If your RG353V still has Android, first follow the original [ROCKNIX RG353V installation instructions](https://rocknix.org/devices/anbernic/rg353pmvvs/#installation) and get ROCKNIX booting successfully on the device. Then return here to flash and install Slot.** Confirming ROCKNIX boots from SD is sufficient; you do not need to install ROCKNIX onto eMMC first.
 
-The upstream procedure is:
+The upstream guide covers the incompatible legacy bootloader and Android removal. That preparation erases internal Android/data; back up first and follow the device-specific instructions directly. Do not repeat it on an already working compatible Linux installation. ROCKNIX's separate [generic internal installer](https://rocknix.org/play/installtointernal/) is for listed Qualcomm platforms, not the RG353V/RK3566.
 
-1. Install ADB on the computer. Remove SD cards and enter Android recovery with **Power + Volume Down**.
-2. Connect the handheld's **DC USB-C** port to the computer and run `adb root`.
-3. Back up internal storage before erasing it; the guide uses `adb pull /dev/block/mmcblk0 android.img`.
-4. Follow the linked RG353-specific erase procedure. It targets the **entire internal device**, destroying Android and internal data, despite calling it an Android-partition wipe. It is not a factory reset.
-5. Upstream then inserts a prepared ROCKNIX SD and reboots.
+Our installer starts only after the Slot TF1 starter boots. Current clean-install qualification began with a compatible internal Linux boot chain; direct conversion from stock Android has not been separately qualified.
 
-Slot's installer can replace eMMC only **after its TF1 starter has booted**. It cannot clear this prerequisite before startup. The current release's clean-install tests began with an already compatible internal boot chain; a stock-Android-to-Slot conversion has not been separately qualified. Do not erase a working Linux installation just to repeat Android preparation.
+### Included eMMC bootloader and F-held recovery
 
-The **F-held TF1 override belongs to Slot's installed loader**; do not assume stock Android provides it. ROCKNIX's separate [generic internal installer](https://rocknix.org/play/installtointernal/) lists Qualcomm platforms, not the RG353V/RK3566, and is not this device's procedure. Once Slot setup is running, use its own destination chooser below.
+The release image includes our validated RG353V U-Boot loader. Choosing **Install to internal storage** installs that loader onto eMMC after the system files have been verified, then reads the written loader back and checks its checksum. This replaces the previous writable internal bootloader.
+
+- **Normal Power-on:** try Slot on eMMC first, with no boot-menu countdown.
+- **Hold F before Power-on:** try the bootable TF1 SD first; keep F held until its splash/setup appears.
+- If the preferred boot flow returns without booting, the loader tries the other medium.
+
+Choosing **Set up this SD card** does not replace the internal bootloader. The F shortcut requires our loader to have been installed on eMMC; it is not assumed on factory firmware. Loader selection avoids an intentional boot delay, but storage and system startup still take time; the timings below start at Linux entry.
 
 ## Choose a destination
 
@@ -54,11 +56,11 @@ On a macOS file-open dialog, **Command + Shift + G** opens Go to Folder if you n
 
 ### 2. Choose where to install
 
-![Choose this SD card](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/81c0148/wiki/images/setup/01-destination-sd.png)
+![Choose this SD card](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/3e67f82/wiki/images/setup/01-destination-sd.png)
 
 **Set up this SD card** keeps Slot on the card you just flashed and allocates its remaining space for games. This keeps an already compatible internal Linux installation intact. Stock Android still has the prerequisite described above.
 
-![Choose internal eMMC](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/81c0148/wiki/images/setup/02-destination-emmc.png)
+![Choose internal eMMC](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/3e67f82/wiki/images/setup/02-destination-emmc.png)
 
 **Install to internal storage** copies the complete selected system to eMMC and replaces its existing contents, including Android. The SD is the installer source. The capacities shown here are examples; trust the values on your own device.
 
@@ -66,7 +68,7 @@ Use **Up/Down** to choose and **A** to continue. B powers off from this first pa
 
 ### 3. Pick a preset
 
-![Preset descriptions](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/81c0148/wiki/images/setup/04-preset-recommended.png)
+![Preset descriptions](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/3e67f82/wiki/images/setup/04-preset-recommended.png)
 
 | Preset | What happens next |
 | --- | --- |
@@ -77,29 +79,29 @@ Use **Up/Down** to choose and **A** to continue. B powers off from this first pa
 
 Use the **D-pad in all four directions** to move through the 2×2 grid: Minimal / Recommended on top, Full / Custom below. Press **A** to select or **B** to return. Full automatically follows the image's module catalog; future features are included without maintaining a separate preset list. It installs optional capabilities; settings such as Enhanced Audio remain Off until enabled.
 
-![Full preset selected](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/81c0148/wiki/images/setup/05-preset-full.png)
+![Full preset selected](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/3e67f82/wiki/images/setup/05-preset-full.png)
 
 Minimal and Recommended do not install networking or developer tools. A Minimal SD installation can receive games through a computer card reader. Before choosing Minimal for internal storage, consider how you will add games; choose Recommended, Full or Custom to include a transfer method.
 
 ### 4. Select features, if using Custom
 
-![Choose features](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/81c0148/wiki/images/setup/06-features-emulators.png)
+![Choose features](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/3e67f82/wiki/images/setup/06-features-emulators.png)
 
 Use **A or Left/Right** to turn a feature On/Off. Hold Up/Down to move through the longer list. **Y** explains the selected feature; **B** closes the explanation.
 
-![Feature explanation](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/81c0148/wiki/images/setup/info-usb-network.png)
+![Feature explanation](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/3e67f82/wiki/images/setup/info-usb-network.png)
 
 At least one emulator is required. mGBA plays GB/GBC/GBA; gpSP plays GBA. The selector adds required dependencies where appropriate and explains unavailable combinations. [Every module and its explanation](https://github.com/mriverodorta/slot-rg353v/wiki/Setup-and-Modules).
 
 Choose **Review Installation** at the bottom. B returns to presets.
 
-![No transfer route warning](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/81c0148/wiki/images/setup/15-no-transfer-warning.png)
+![No transfer route warning](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/3e67f82/wiki/images/setup/15-no-transfer-warning.png)
 
 Read access warnings carefully. An eMMC installation without USB Storage, an external-card route or a network service has no convenient way to receive games afterward. Go back and select a route if that was unintended.
 
 ### 5. Review your selection
 
-![Review selected installation](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/81c0148/wiki/images/setup/08-review-top.png)
+![Review selected installation](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/3e67f82/wiki/images/setup/08-review-top.png)
 
 Scroll through the entire review to see the destination, consoles, preset, installed features, game-transfer routes and startup behavior. This page does not change toggles. **B** goes back to edit; **A** advances to confirmation.
 
@@ -107,31 +109,31 @@ Scroll through the entire review to see the destination, consoles, preset, insta
 
 | SD setup | Internal installation |
 | --- | --- |
-| ![SD confirmation](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/81c0148/wiki/images/setup/10-confirm-sd.png) | ![eMMC erase confirmation](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/81c0148/wiki/images/setup/13-confirm-emmc.png) |
+| ![SD confirmation](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/3e67f82/wiki/images/setup/10-confirm-sd.png) | ![eMMC erase confirmation](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/3e67f82/wiki/images/setup/13-confirm-emmc.png) |
 
 The final page shows the partition allocation. The initial choice is **Cancel**. Select **Set Up SD Card** or **Erase and Install** only after checking the destination. Internal installation erases internal data. Use adequate charge or a reliable power source; do not interrupt partitioning or copying.
 
 ### 7. Wait for setup
 
-![Installation activity](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/81c0148/wiki/images/setup/progress-088-1.png)
+![Installation activity](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/3e67f82/wiki/images/setup/progress-088-1.png)
 
 The operation name, progress bar, moving activity indicator and elapsed counter show what is happening. A stage can take longer on a slower card. The illustration is a demonstration, not an installation-speed claim. Do not power off during setup.
 
 ### 8. Restart into Slot
 
-![Completed SD installation](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/81c0148/wiki/images/setup/12-complete-sd.png)
+![Completed SD installation](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/3e67f82/wiki/images/setup/12-complete-sd.png)
 
 Read the completed page for game-folder and transfer instructions; it scrolls. **A** restarts and **B** powers off. With our eMMC selector present, hold **F while pressing A** and retain F until the splash to boot this SD. An eMMC installation starts normally without F.
 
 ### 9. Set the clock
 
-![Initial clock configuration](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/81c0148/wiki/images/features/clock-setup.png)
+![Initial clock configuration](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/3e67f82/wiki/images/features/clock-setup.png)
 
 Clock setup remains part of first run. Miami/Eastern is preselected. Check the date, time and UTC offset, then press A to confirm. The default is UTC−04:00; use UTC−05:00 during standard time. Do not assume automatic daylight-saving adjustment. Optional automatic network time requires an enabled internet connection. [First-run configuration](https://github.com/mriverodorta/slot-rg353v/wiki/First-Run-and-Settings).
 
 ### Setup animation and video
 
-![Native setup walkthrough](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/81c0148/wiki/media/setup-walkthrough.gif)
+![Native setup walkthrough](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/3e67f82/wiki/media/setup-walkthrough.gif)
 
 This rendered walkthrough demonstrates the interface and condenses installation progress. SD capacity, selected modules and installation speed vary.
 

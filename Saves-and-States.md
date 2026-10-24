@@ -10,9 +10,9 @@
 
 The state browser is reached through the in-game States access (double-F by default). Left/Right browses entries. Follow A's displayed load action. Y requests deletion; the confirmation requires A to delete, and B cancels. Save/load notifications show text in the fading bar, including with Perfect overlays.
 
-![State browser](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/81c0148/wiki/images/features/states.png)
+![State browser](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/3e67f82/wiki/images/features/states.png)
 
-![Confirm state deletion](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/81c0148/wiki/images/features/states-delete.png)
+![Confirm state deletion](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/3e67f82/wiki/images/features/states-delete.png)
 
 ## Feature controls
 

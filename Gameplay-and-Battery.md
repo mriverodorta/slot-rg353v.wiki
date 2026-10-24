@@ -1,6 +1,6 @@
 # Gameplay, sound and battery
 
-![Gameplay preferences](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/81c0148/wiki/images/features/game.png)
+![Gameplay preferences](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/3e67f82/wiki/images/features/game.png)
 
 Open **Settings → Gameplay** to adjust the installed game features. System → Features can disable their user actions; optional modules must first be installed.
 
@@ -15,13 +15,13 @@ Open **Settings → Gameplay** to adjust the installed game features. System →
 
 ## Pause and resume
 
-![In-game pause menu](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/81c0148/wiki/images/features/pause.png)
+![In-game pause menu](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/3e67f82/wiki/images/features/pause.png)
 
 Tap **F** to pause and open the in-game menu. Resume returns to play; Settings exposes the relevant picture, gameplay and control adjustments; Exit Game returns to the shelf. **Hold F** is the direct eject shortcut. Double-F opens States when enabled. [Progress formats](https://github.com/mriverodorta/slot-rg353v/wiki/Saves-and-States).
 
 ## Sound
 
-![Speaker, headphone and audio options](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/81c0148/wiki/images/features/audio.png)
+![Speaker, headphone and audio options](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/3e67f82/wiki/images/features/audio.png)
 
 The speaker and 3.5 mm headphones keep separate volume levels. Start at a comfortable low volume after changing outputs. The active route should survive sleep/wake and jack insertion/removal.
 
@@ -41,7 +41,7 @@ A Metroid: Zero Mission title/demo comparison used 13 minutes per governor, excl
 
 If you install the optional **Schedutil Governor** module, System → Schedutil Governor lets you compare the alternative policy. It starts Off, even with a Full installation. On selects schedutil; Off restores ondemand with its 20 ms sampling interval. The choice applies without restarting and is remembered on reboot and wake. Startup still uses its normal brief boost through the first visible frame. CPU frequency limits and GPU settings stay unchanged.
 
-![Optional CPU governor setting](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/81c0148/wiki/images/features/cpu-governor.png)
+![Optional CPU governor setting](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/3e67f82/wiki/images/features/cpu-governor.png)
 
 ## Sleep and shutdown
 

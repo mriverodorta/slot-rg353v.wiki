@@ -1,6 +1,6 @@
 # Small OTA updates
 
-![OTA Updates menu](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/81c0148/wiki/images/features/updates.png)
+![OTA Updates menu](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/3e67f82/wiki/images/features/updates.png)
 
 The screen above illustrates the menu with example version data. The production [OTA channel](https://github.com/mriverodorta/slot-rg353v/releases/tag/ota-stable) is live. The exact public installation fetched its catalog over HTTPS, verified the embedded publisher key and accepted sequence 1 as **up to date**. The first catalog is empty; there is no newer package to install yet. Component catch-up, rollback and OS reboot continuation have separate real-device qualification described below.
 
