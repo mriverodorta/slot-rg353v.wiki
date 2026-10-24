@@ -33,7 +33,7 @@ The walkthrough uses the actual installer renderer. Feature choices and installa
 | [Release procedure](https://github.com/mriverodorta/slot-rg353v/wiki/Releasing) | Clean image, corresponding source and qualification |
 | [All screens and media](https://github.com/mriverodorta/slot-rg353v/wiki/Screens-and-Media) | Setup pages, feature illustrations, GIFs and videos |
 
-[Credits and licenses](https://github.com/mriverodorta/slot-rg353v/blob/v0.1.0/CREDITS.md) · [Contributing](https://github.com/mriverodorta/slot-rg353v/blob/v0.1.0/CONTRIBUTING.md) · [Project README](https://github.com/mriverodorta/slot-rg353v/blob/v0.1.0/README.md)
+[Credits and licenses](https://github.com/mriverodorta/slot-rg353v/blob/main/CREDITS.md) · [Contributing](https://github.com/mriverodorta/slot-rg353v/blob/v0.1.0/CONTRIBUTING.md) · [Project README](https://github.com/mriverodorta/slot-rg353v/blob/v0.1.0/README.md)
 
 These files are the version-controlled user guide and can always be read alongside the code. The separate GitHub Wiki uses the same pages, with links rewritten for wiki navigation.
 

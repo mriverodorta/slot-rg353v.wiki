@@ -16,7 +16,7 @@ The guide and its assets are version-controlled in `wiki/`. Markdown links use r
 
 The animations contain no audio, title cards or timing labels over the device UI. Their captions and this provenance explain how they were made. The 640×480 frames match the panel's pixel dimensions; they do not reproduce its optical brightness, reflections or camera exposure.
 
-The requested GBA illustrations use **Perfect overlays + Shimmerless**. They therefore include Perfect artwork in the rendered screenshots; the original/adaptation ownership and [no-license-specified notice](https://github.com/mriverodorta/slot-rg353v/blob/v0.1.0/CREDITS.md) apply to these assets as well. Nothing has been uploaded.
+The requested GBA illustrations use **Perfect overlays + Shimmerless**. They therefore include Perfect artwork in the rendered screenshots; the original/adaptation ownership and [no-license-specified notice](https://github.com/mriverodorta/slot-rg353v/blob/main/CREDITS.md) apply to these assets as well. Nothing has been uploaded.
 
 ## Generate assets
 

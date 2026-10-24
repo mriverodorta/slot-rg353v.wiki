@@ -4,7 +4,7 @@ Image creation does not publish anything. The earlier inherited RG SP/H700 autom
 
 ## Before publication
 
-1. Retain Perfect's original/adaptation ownership, provenance and no-license-specified notice in source, binaries and README, as explicitly directed by the project owner. See [Credits](https://github.com/mriverodorta/slot-rg353v/blob/v0.1.0/CREDITS.md). Attribution does not establish permission or license the artwork under the project's GPL terms.
+1. Retain Perfect's original/adaptation ownership, provenance and no-license-specified notice in source, binaries and README, as explicitly directed by the project owner. See [Credits](https://github.com/mriverodorta/slot-rg353v/blob/main/CREDITS.md). Attribution does not establish permission or license the artwork under the project's GPL terms.
 2. Choose a version and freeze the source, exact upstream locks and device layer. Include the final repository commit in the release record.
 3. Build with `build-release.sh`. Use a fresh directory under `release/`, not a renamed private image. Public composition rejects private provisioning and localdev input paths.
 4. Inspect the composed boot/system/module payloads for credentials, authorized keys, seeded server identities and personal content. Include licenses and corresponding sources for the distributed frontend, patched cores and OS packages as required. Verify source packages actually match the binaries.
