@@ -75,7 +75,7 @@ Settings use the selected wallpaper. Waking from a settings screen intentionally
 | --- | --- |
 | ![Settings](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/3e67f82/wiki/images/features/settings.png) | ![System settings](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/3e67f82/wiki/images/features/system-bottom.png) |
 
-Every screen is linked in the [visual reference](https://github.com/mriverodorta/slot-rg353v/wiki/Screens-and-Media). The pages below expand the practical steps:
+The pages below illustrate the practical steps:
 
 - [First-run settings](https://github.com/mriverodorta/slot-rg353v/wiki/First-Run-and-Settings): time, appearance, sound and restrictions.
 - [Connections](https://github.com/mriverodorta/slot-rg353v/wiki/Connections): Wi-Fi, USB networking, SSH, SMB and USB Storage.

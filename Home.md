@@ -31,7 +31,6 @@ The walkthrough uses the actual installer renderer. Feature choices and installa
 | [Build from source](https://github.com/mriverodorta/slot-rg353v/wiki/Building) | Pins, device layer, caches and image composition |
 | [Private development](https://github.com/mriverodorta/slot-rg353v/wiki/Development) | Personal Wi-Fi/public SSH key provisioning |
 | [Release procedure](https://github.com/mriverodorta/slot-rg353v/wiki/Releasing) | Clean image, corresponding source and qualification |
-| [All screens and media](https://github.com/mriverodorta/slot-rg353v/wiki/Screens-and-Media) | Setup pages, feature illustrations, GIFs and videos |
 
 [Credits and licenses](https://github.com/mriverodorta/slot-rg353v/blob/main/CREDITS.md) · [Contributing](https://github.com/mriverodorta/slot-rg353v/blob/3e67f82/CONTRIBUTING.md) · [Project README](https://github.com/mriverodorta/slot-rg353v/blob/3e67f82/README.md)
 

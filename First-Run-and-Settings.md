@@ -62,4 +62,4 @@ Developer Mode is the explicit exception for development across restarts. It req
 
 Open a game, check picture and controls, and use a comfortable volume. Tap F for the pause menu; hold F to eject back to the shelf. Tap Power to sleep and tap again to wake. If you wake from Settings, returning to the shelf is expected.
 
-Next: [add games](https://github.com/mriverodorta/slot-rg353v/wiki/Adding-Games), [saves and resume](https://github.com/mriverodorta/slot-rg353v/wiki/Saves-and-States), or [all setup screens](https://github.com/mriverodorta/slot-rg353v/wiki/Screens-and-Media).
+Next: [add games](https://github.com/mriverodorta/slot-rg353v/wiki/Adding-Games), [saves and resume](https://github.com/mriverodorta/slot-rg353v/wiki/Saves-and-States), or [installation](https://github.com/mriverodorta/slot-rg353v/wiki/Installation).

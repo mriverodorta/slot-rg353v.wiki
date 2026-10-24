@@ -15,7 +15,6 @@
 - [Screenshots and Gallery](https://github.com/mriverodorta/slot-rg353v/wiki/Screenshots-and-Gallery)
 - [OTA updates](https://github.com/mriverodorta/slot-rg353v/wiki/OTA-Updates)
 - [Troubleshooting](https://github.com/mriverodorta/slot-rg353v/wiki/Troubleshooting)
-- [All screens and videos](https://github.com/mriverodorta/slot-rg353v/wiki/Screens-and-Media)
 
 **Building and contributing**
 
