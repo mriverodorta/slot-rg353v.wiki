@@ -24,4 +24,4 @@
 - [Media production](https://github.com/mriverodorta/slot-rg353v/wiki/Media-Production)
 - [Release procedure](https://github.com/mriverodorta/slot-rg353v/wiki/Releasing)
 - [Credits](https://github.com/mriverodorta/slot-rg353v/blob/main/CREDITS.md)
-- [Contributing](https://github.com/mriverodorta/slot-rg353v/blob/f998f84/CONTRIBUTING.md)
+- [Contributing](https://github.com/mriverodorta/slot-rg353v/blob/81c0148/CONTRIBUTING.md)

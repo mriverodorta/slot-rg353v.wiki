@@ -2,7 +2,7 @@
 
 ## Diagnostics and profilers
 
-![Diagnostics menu](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/f998f84/wiki/images/features/diagnostics.png)
+![Diagnostics menu](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/81c0148/wiki/images/features/diagnostics.png)
 
 System → Diagnostics shows live readings, versions and service status when its module is installed. Collection happens while the page is open. An inactive optional service may simply be switched off; a completed oneshot unit can be active without a running process. Diagnostics does not export reports or create report files.
 
@@ -38,6 +38,7 @@ For an unbootable eMMC update, use the known-good TF1 recovery card and hold F a
 
 | Symptom | Check first |
 | --- | --- |
+| TF1 starts Android or never reaches setup | Check the [stock Android/legacy-loader prerequisite](https://github.com/mriverodorta/slot-rg353v/wiki/Installation#before-starting-stock-android-and-the-legacy-bootloader); F-held SD selection requires our installed loader |
 | A menu option is missing | Was its module selected during setup? Is the console supported by an installed core? |
 | A game is missing | Correct Games folder, uncompressed extension, supported emulator and refreshed library |
 | A shortcut does nothing | Installed module, System → Features restriction and remapping conflict |

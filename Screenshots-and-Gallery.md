@@ -4,7 +4,7 @@ These are independent installer modules. Install Screenshots to capture images e
 
 ## Capture
 
-![Capture configuration](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/f998f84/wiki/images/features/screenshots.png)
+![Capture configuration](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/81c0148/wiki/images/features/screenshots.png)
 
 Press **Select + Start** during a game. Screenshots are PNG files under the SLOT `Screenshots` directory. System → Screenshots independently selects whether captured images include shaders, screen filters and overlays. These choices affect the saved picture, not the live game settings. Confirm a new image in Gallery or by copying it to a computer.
 
@@ -12,7 +12,7 @@ The shortcut can be remapped in Controls. If nothing happens, check that Screens
 
 ## Gallery
 
-![Screenshot grid sorted by date](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/f998f84/wiki/images/features/gallery-grid-date.png)
+![Screenshot grid sorted by date](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/81c0148/wiki/images/features/gallery-grid-date.png)
 
 Gallery is a top-level Settings item when installed. Its grid can be sorted **by game, date or platform**; cycle sorting with L/R. A opens the selected image full screen. Left/Right and L/R move between images in full-screen view. B returns.
 
@@ -30,8 +30,8 @@ Button legends appear when you press controls, fade after two seconds without in
 
 | Full-screen image | Legends hidden |
 | --- | --- |
-| ![Full-screen screenshot with legends](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/f998f84/wiki/images/features/gallery-image.png) | ![Full-screen screenshot without legends](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/f998f84/wiki/images/features/gallery-image-hidden.png) |
+| ![Full-screen screenshot with legends](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/81c0148/wiki/images/features/gallery-image.png) | ![Full-screen screenshot without legends](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/81c0148/wiki/images/features/gallery-image-hidden.png) |
 
-![Confirm screenshot deletion](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/f998f84/wiki/images/features/gallery-delete.png)
+![Confirm screenshot deletion](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/81c0148/wiki/images/features/gallery-delete.png)
 
 The guide illustrates Zelda, Metroid Fusion and Golden Sun. These are screenshots, not included games or save files. Gallery works with your own PNG screenshots. Installing Gallery alone does not add the screenshot shortcut; installing Screenshots alone still lets you copy/view images on a computer.

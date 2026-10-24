@@ -1,8 +1,8 @@
 # Startup, sleep and recovery
 
-![Boot splash to cartridge shelf](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/f998f84/wiki/media/boot-to-shelf.gif)
+![Boot splash to cartridge shelf](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/81c0148/wiki/media/boot-to-shelf.gif)
 
-**Boot timing replay** at 640×480, using an earlier captured run's percentage changes and swap timestamps. [Timing data](https://github.com/mriverodorta/slot-rg353v/blob/f998f84/wiki/media/boot-timing.json). The software first-scene marker was **4.664 seconds from Linux entry**; the first splash was at 1.152 seconds. This profiling run includes capture overhead and does not represent the latest eMMC or SD measurements below. Images use the actual renderer and guide shelf; this is not camera footage.
+**Boot timing replay** at 640×480, using an earlier captured run's percentage changes and swap timestamps. [Timing data](https://github.com/mriverodorta/slot-rg353v/blob/81c0148/wiki/media/boot-timing.json). The software first-scene marker was **4.664 seconds from Linux entry**; the first splash was at 1.152 seconds. This profiling run includes capture overhead and does not represent the latest eMMC or SD measurements below. Images use the actual renderer and guide shelf; this is not camera footage.
 
 ## What a boot time means
 
@@ -19,7 +19,7 @@ The 23 October 2026 comparison kept the same verified kernel, compressed OS, fro
 | Internal eMMC | 4.310 s | 4.292 s | 4.284 s | **4.295 s** |
 | TF1 microSD | 5.286 s | 5.160 s | 5.125 s | **5.190 s** |
 
-The SD configuration averaged **895 ms longer (+20.8%)**. About 713 ms of that difference occurred during initramfs/systemd startup. These results compare the complete storage configurations, including TF1 presence, rather than isolating raw media transfer speed. A separate manually initiated eMMC boot recorded a Linux-to-shelf marker of 4.257 seconds; it is not included in the three-run average. [Exact timing data and conditions](https://github.com/mriverodorta/slot-rg353v/blob/f998f84/wiki/media/boot-media-comparison-timing.json).
+The SD configuration averaged **895 ms longer (+20.8%)**. About 713 ms of that difference occurred during initramfs/systemd startup. These results compare the complete storage configurations, including TF1 presence, rather than isolating raw media transfer speed. A separate manually initiated eMMC boot recorded a Linux-to-shelf marker of 4.257 seconds; it is not included in the three-run average. [Exact timing data and conditions](https://github.com/mriverodorta/slot-rg353v/blob/81c0148/wiki/media/boot-media-comparison-timing.json).
 
 All times above run from **Linux entry to the first shelf frame**. They exclude shutdown, U-Boot, SD fallback, the physical Power/rumble interval and Wi-Fi reconnection. All six measured restarts passed boot/software/storage checks, with games and save/state hashes unchanged. Network availability can follow the shelf; card performance, library size and selected features can affect startup.
 
@@ -66,7 +66,7 @@ A fresh before/after set kept the same TF1/TF2 layout, game library, selected ca
 | Before internal scan overlap | 5.990 s | 5.487 s | 5.493 s | 5.657 s |
 | Internal scan alongside graphics | 5.216 s | 5.234 s | 5.424 s | 5.292 s |
 
-The observed average reduction was **365 ms (6.5%)**. Frontend startup fell from **1.334 to 1.038 seconds**, about **296 ms**. The main-thread scan interval fell from **279 ms to 0.4 ms**; the primary worker finished before root/settings preparation in all three updated runs. Graphics preparation increased by about 41 ms under concurrent I/O, already included in the net result. Some of the total saving is variation before frontend entry. [Timing data](https://github.com/mriverodorta/slot-rg353v/blob/f998f84/wiki/media/boot-scan-overlap-timing.json).
+The observed average reduction was **365 ms (6.5%)**. Frontend startup fell from **1.334 to 1.038 seconds**, about **296 ms**. The main-thread scan interval fell from **279 ms to 0.4 ms**; the primary worker finished before root/settings preparation in all three updated runs. Graphics preparation increased by about 41 ms under concurrent I/O, already included in the net result. Some of the total saving is variation before frontend entry. [Timing data](https://github.com/mriverodorta/slot-rg353v/blob/81c0148/wiki/media/boot-scan-overlap-timing.json).
 
 These are software restarts from Linux entry to first scene, with heavy profiling only after the shelf. They do not establish a physical cold Power-to-shelf time or a new eMMC result. Both cores, the kernel and OS image were unchanged; the previous frontend remained available for rollback. Fresh-install and physical cold-start qualification of this exact refinement remain separate.
 
@@ -83,7 +83,7 @@ The next controlled set used the same TF1 system, TF2 game library, selected GBC
 
 Frontend initialization consistently fell from **1.027 to 0.900 seconds**, about **126 ms**. Remaining cartridge-pixel/upload waiting after frontend construction fell from **327 to 290 ms**; root/settings preparation also overlaps graphics now. These intervals overlap and must not be added as independent savings.
 
-The total boot averages differ by only **9 ms**, so this set establishes **no meaningful overall boot-time reduction**. Earlier startup averaged 118 ms longer in the updated set: initramfs varied by about 76 ms and systemd-to-service by 46 ms, while launcher time stayed effectively unchanged. These three-run samples do not establish that the frontend change caused variation before its process started. [Timing data](https://github.com/mriverodorta/slot-rg353v/blob/f998f84/wiki/media/boot-art-overlap-timing.json).
+The total boot averages differ by only **9 ms**, so this set establishes **no meaningful overall boot-time reduction**. Earlier startup averaged 118 ms longer in the updated set: initramfs varied by about 76 ms and systemd-to-service by 46 ms, while launcher time stayed effectively unchanged. These three-run samples do not establish that the frontend change caused variation before its process started. [Timing data](https://github.com/mriverodorta/slot-rg353v/blob/81c0148/wiki/media/boot-art-overlap-timing.json).
 
 All six normal restarts passed the native guards and reached the populated shelf with Wi-Fi SSH; USB networking stayed Off. The previous frontend is retained for rollback, both cores and the OS/kernel remain unchanged, and save/state hashes were checked before and after. This component was tested on TF1; a fresh image and physical cold-start qualification remain separate from these Linux-entry measurements.
 
@@ -97,7 +97,7 @@ Two further candidates were tested with the same TF1 system card and TF2 game li
 | exFAT-only filesystem probe | 5.187 s | 5.180 s | 5.307 s | 5.225 s |
 | Parallel console directory scans | 5.061 s | 5.495 s | 5.335 s | 5.297 s |
 
-**Neither change was retained.** The filtered probe was faster in a warm read-only check but did not improve controlled-restart discovery/boot measurements. Parallel console scanning increased its average scan interval from 479 to 517 ms and frontend initialization from 902 to 938 ms. The previous OS, frontend and verified rollback frontend were restored. Additional native tests now cover rejection of ext4 and missing paths. [Timing data](https://github.com/mriverodorta/slot-rg353v/blob/f998f84/wiki/media/boot-storage-timing.json).
+**Neither change was retained.** The filtered probe was faster in a warm read-only check but did not improve controlled-restart discovery/boot measurements. Parallel console scanning increased its average scan interval from 479 to 517 ms and frontend initialization from 902 to 938 ms. The previous OS, frontend and verified rollback frontend were restored. Additional native tests now cover rejection of ext4 and missing paths. [Timing data](https://github.com/mriverodorta/slot-rg353v/blob/81c0148/wiki/media/boot-storage-timing.json).
 
 These experiments targeted the earlier 4.5–4.6-second eMMC experience. TF1-system measurements also include loading Linux libraries and rendered-art caches from SD, so their difference could not all be assigned to inserted-card discovery. Historical graphics/artwork timings came from different builds and conditions. The subsequent [same-build storage comparison](#latest-controlled-restarts) now records a 4.295-second eMMC average and a 5.190-second TF1 average; it supersedes those historical timings as the current eMMC-versus-SD reference.
 
@@ -113,6 +113,8 @@ The frontend presents 100% once and immediately draws the first scene. In the ca
 
 ## Normal startup
 
+These instructions assume a compatible internal boot chain. Stock Android/legacy-loader devices first need the [RG353V preparation described in Installation](https://github.com/mriverodorta/slot-rg353v/wiki/Installation#before-starting-stock-android-and-the-legacy-bootloader). Holding F with stock firmware is not a substitute.
+
 With our loader installed, eMMC starts normally without F. Hold F before pressing Power to select the TF1 recovery/setup SD, and keep F held until its splash/setup. An SD installation alongside eMMC can require F on each restart. This is our installed loader's behavior, not a universal factory-ROM shortcut.
 
 First-run clock setup appears before ordinary use. Check the date/time and Miami/Eastern offset, confirm with A, then reach the shelf. After first run, an ejected game returns to the remembered shelf/cartridge. A game left inserted resumes directly on the next start when its resume state is readable. The [save-location policy](https://github.com/mriverodorta/slot-rg353v/wiki/Adding-Games#save-location) also applies during startup; keep a Game-mode card inserted. Optional services start off unless Developer Mode is enabled.
@@ -121,7 +123,7 @@ First-run clock setup appears before ordinary use. Check the date/time and Miami
 
 Hold **Power for about one second** to open the Power menu. Choose **Power Off** and confirm with **A** for a full shutdown, or choose **Restart** for a software reboot. Slot saves resume progress without ejecting the game. On the next start, that cartridge should resume directly; holding A while opening a cartridge bypasses resume when you need the title screen instead.
 
-![Power menu over a running game](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/f998f84/wiki/images/features/power-menu-game.png)
+![Power menu over a running game](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/81c0148/wiki/images/features/power-menu-game.png)
 
 Wait for shutdown to finish before removing a system or Game-mode library card. A short Power tap is sleep, not a full shutdown. Holding Power until the hardware forcibly switches off is a recovery action and can lose unwritten progress.
 

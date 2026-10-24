@@ -2,13 +2,13 @@
 
 This guide describes this project's RG353V firmware, not the original Slot build for other handhelds. Menu entries depend on the installed modules.
 
-![The RG353V cartridge shelf](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/f998f84/wiki/images/features/shelf.png)
+![The RG353V cartridge shelf](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/81c0148/wiki/images/features/shelf.png)
 
 Start with the [illustrated installation walkthrough](https://github.com/mriverodorta/slot-rg353v/wiki/Installation), then [configure the handheld](https://github.com/mriverodorta/slot-rg353v/wiki/First-Run-and-Settings) and [add your games](https://github.com/mriverodorta/slot-rg353v/wiki/Adding-Games).
 
 Current startup measurements are **about 4.2–4.3 s from internal eMMC**, or **about 5.2 s from the tested TF1 microSD**. SD results depend on card speed and quality. These timings measure Linux entry to the shelf; see the [runs and timing definitions](https://github.com/mriverodorta/slot-rg353v/wiki/Boot-and-Recovery#latest-controlled-restarts).
 
-![Setup walkthrough](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/f998f84/wiki/media/setup-walkthrough.gif)
+![Setup walkthrough](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/81c0148/wiki/media/setup-walkthrough.gif)
 
 The walkthrough uses the actual installer renderer. Feature choices and installation progress are demonstrated; installation duration varies.
 
@@ -33,7 +33,7 @@ The walkthrough uses the actual installer renderer. Feature choices and installa
 | [Release procedure](https://github.com/mriverodorta/slot-rg353v/wiki/Releasing) | Clean image, corresponding source and qualification |
 | [All screens and media](https://github.com/mriverodorta/slot-rg353v/wiki/Screens-and-Media) | Setup pages, feature illustrations, GIFs and videos |
 
-[Credits and licenses](https://github.com/mriverodorta/slot-rg353v/blob/main/CREDITS.md) · [Contributing](https://github.com/mriverodorta/slot-rg353v/blob/f998f84/CONTRIBUTING.md) · [Project README](https://github.com/mriverodorta/slot-rg353v/blob/f998f84/README.md)
+[Credits and licenses](https://github.com/mriverodorta/slot-rg353v/blob/main/CREDITS.md) · [Contributing](https://github.com/mriverodorta/slot-rg353v/blob/81c0148/CONTRIBUTING.md) · [Project README](https://github.com/mriverodorta/slot-rg353v/blob/81c0148/README.md)
 
 These files are the version-controlled user guide and can always be read alongside the code. The separate GitHub Wiki uses the same pages, with links rewritten for wiki navigation.
 

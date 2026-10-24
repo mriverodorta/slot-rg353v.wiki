@@ -67,13 +67,13 @@ Help covers CPU policy, Enhanced Audio, run-ahead and rewind, save behavior, scr
 
 | Setting with contextual help | Y Info |
 | --- | --- |
-| ![Governor setting with Y Info](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/f998f84/wiki/images/features/info-governor-hint.png) | ![Governor explanation](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/f998f84/wiki/images/features/info-governor.png) |
+| ![Governor setting with Y Info](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/81c0148/wiki/images/features/info-governor-hint.png) | ![Governor explanation](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/81c0148/wiki/images/features/info-governor.png) |
 
 Settings use the selected wallpaper. Waking from a settings screen intentionally returns to the shelf rather than reopening Settings.
 
 | Top-level settings | System, scrolled |
 | --- | --- |
-| ![Settings](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/f998f84/wiki/images/features/settings.png) | ![System settings](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/f998f84/wiki/images/features/system-bottom.png) |
+| ![Settings](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/81c0148/wiki/images/features/settings.png) | ![System settings](https://raw.githubusercontent.com/mriverodorta/slot-rg353v/81c0148/wiki/images/features/system-bottom.png) |
 
 Every screen is linked in the [visual reference](https://github.com/mriverodorta/slot-rg353v/wiki/Screens-and-Media). The pages below expand the practical steps:
 
